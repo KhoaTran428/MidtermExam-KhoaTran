@@ -9,5 +9,12 @@ package com.mycompany.midterm1;
  * @author Owner
  */
 public class ProductManager {
+    public static void main(String[] args) {
+        System.out.println("Product Manager Initialized.");
+    }
     
+    // Calculates the discount amount based on a price and percentage
+    public double calculateDiscount(double price, double percentage) {
+    return price * (percentage / 100);
+}
 }
