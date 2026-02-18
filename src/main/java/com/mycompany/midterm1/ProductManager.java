@@ -9,5 +9,7 @@ package com.mycompany.midterm1;
  * @author Owner
  */
 public class ProductManager {
-    
+    public static void main(String[] args) {
+        System.out.println("Product Manager Initialized.");
+    }
 }
