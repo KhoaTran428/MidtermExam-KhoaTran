@@ -13,6 +13,7 @@ public class ProductManager {
         System.out.println("Product Manager Initialized.");
     }
     
+    // Calculates the discount amount based on a price and percentage
     public double calculateDiscount(double price, double percentage) {
     return price * (percentage / 100);
 }
