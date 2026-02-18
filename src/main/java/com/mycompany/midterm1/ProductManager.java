@@ -12,4 +12,8 @@ public class ProductManager {
     public static void main(String[] args) {
         System.out.println("Product Manager Initialized.");
     }
+    
+    public double calculateDiscount(double price, double percentage) {
+    return price * (percentage / 100);
+}
 }
